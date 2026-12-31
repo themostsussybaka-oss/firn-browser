@@ -1,12 +1,12 @@
 # Firn Browser
 
-[Visit the Firn website](https://firnbrowser.pages.dev/) · [Download Firn for Windows or macOS](https://github.com/themostsussybaka-oss/firn-browser/releases/tag/v0.1.8)
+[Visit the Firn website](https://firnbrowser.pages.dev/) · [Download Firn for Windows or macOS](https://github.com/themostsussybaka-oss/firn-browser/releases/tag/v0.1.9)
 
 This repository contains the public download site. Browser installers are attached to GitHub Releases. Downloads are available for Windows 11 x64, Windows 11 ARM64 and Apple Silicon Macs with macOS 14 or newer. These builds are previews. Review the release notes and checksums before installation.
 
 ## Updates
 
-Firn 0.1.2 and later check the signed [release feed](https://themostsussybaka-oss.github.io/firn-browser/updates/stable.json) on GitHub Pages. Downloads come from GitHub Releases. Users of older versions need one manual upgrade. Firn 0.1.8 adds drag-and-drop ordering for pins and bookmarks, an optional bookmarks bar and hover-only close buttons for regular tabs. Classic mode puts search below the tabs and gives the selected top tab a curved notch connected to the search field. Choose Windows-style controls to keep the conventional window buttons on the right. Vertical tabs keep their rounded highlight. From 0.1.4, choose **Restart to update** after downloading the update.
+Firn 0.1.2 and later check the signed [release feed](https://themostsussybaka-oss.github.io/firn-browser/updates/stable.json) on GitHub Pages. Downloads come from GitHub Releases. Users of older versions need one manual upgrade. Firn 0.1.9 introduces Gemini visual search, a more compact toolbar, adaptive pinned tabs and bookmark-bar layout, native Mac window controls, and Windows image context-menu downloads. From 0.1.4, choose **Restart to update** after downloading the update.
 
 ## Website
 
