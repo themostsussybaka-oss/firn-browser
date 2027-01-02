@@ -1,6 +1,6 @@
 # Fern Browser
 
-[Visit the Fern website](https://fernbrowser.pages.dev/) · [Download Fern for Windows](https://github.com/themostsussybaka-oss/firn-browser/releases/tag/v0.1.10)
+[Visit the Fern website](https://fernbrowser.pages.dev/) · [Download Fern for Windows](https://github.com/themostsussybaka-oss/firn-browser/releases/tag/v0.1.11)
 
 This repository contains the public download site. Browser installers are attached to GitHub Releases. Downloads are available for Windows 11 x64 and Windows 11 ARM64. The macOS download is temporarily unavailable. These builds are previews. Review the release notes and checksums before installation.
 
