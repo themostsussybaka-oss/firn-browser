@@ -6,22 +6,17 @@ const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 const architecture = $('select.arch');
 let selectedManually = false;
 
-function selectOS(os) {
-  const mac = os === 'mac';
-  for (const b of all('[data-os]')) b.setAttribute('aria-pressed', b.dataset.os === os);
-  architecture.hidden = mac;
-  $('span.arch').hidden = !mac;
-  const file = mac ? 'mac' : architecture.value;
+function selectOS() {
+  const file = architecture.value;
   $('.get').href = $('[data-file=' + file + ']').href;
-  const label = mac ? 'Apple Silicon, macOS 14 or later'
-    : file === 'arm64' ? 'Windows 11 ARM64 preview' : 'Windows 11 x64';
+  const label = file === 'arm64' ? 'Windows 11 ARM64 preview' : 'Windows 11 x64';
   $('.get').setAttribute('aria-label', 'Download Fern for ' + label);
 }
 const platform = navigator.userAgentData?.platform || navigator.platform || '';
 if (/Windows|Win32/i.test(platform) && /ARM64|aarch64/i.test(navigator.userAgent)) {
   architecture.value = 'arm64';
 }
-selectOS(/mac/i.test(platform) && !navigator.maxTouchPoints ? 'mac' : 'windows');
+selectOS('windows');
 architecture.addEventListener('change', () => {
   selectedManually = true;
   selectOS('windows');
